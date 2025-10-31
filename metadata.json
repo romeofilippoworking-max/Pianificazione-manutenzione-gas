@@ -1,0 +1,5 @@
+{
+  "name": "Gas Maintenance Route Planner",
+  "description": "An intelligent application to optimize daily routes for gas meter maintenance technicians. It uses AI to logically group jobs, considering travel time and appointments. Features live map visualization, manual schedule adjustments, an AI chat assistant for modifications, and customizable Excel exports.",
+  "requestFramePermissions": []
+}
